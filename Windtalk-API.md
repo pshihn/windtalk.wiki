@@ -16,9 +16,9 @@ _windtalk_ supports the following methods:
 ### expose(target[, endPoint])
 In the iframe/window call _expose_ to expose an object/function to the other window. 
 
-**target** is the object/function to expose
+_**target**_ is the object/function to expose
 
-**endPoint** (Optional) is the window that owns that object. Default value is 'self'. For most cases, you _**do not need to**_ set this argument.
+_**endPoint**_ (Optional) is the window that owns that object. Default value is 'self'. For most cases, you **do not need to** set this argument.
 
 ```javascript
 const color = {
@@ -42,7 +42,7 @@ windtalk.expose(doAdd);
 ### link(endPoint)
 Creates a proxy reference to the object/function exposed by the window (endPoint).
 
-**endPoint** is the window that exposes an object/function.
+_**endPoint**_ is the window that exposes an object/function.
 
 ```javascript
 const color = windtalk.link(iframe.contentWindow);
