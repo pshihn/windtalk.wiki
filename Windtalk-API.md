@@ -62,6 +62,6 @@ console.log(result); // 5
 Check out the [examples page](https://github.com/pshihn/windtalk/wiki/Examples).
 
 ## Contact
-If you have any questions/comments file it under [issues](https://github.com/pshihn/windtalk/issues).
+If you have any questions/comments, add them to [issues](https://github.com/pshihn/windtalk/issues).
 
 Or [Tweet me](https://twitter.com/preetster)
