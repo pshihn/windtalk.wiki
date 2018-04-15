@@ -1,7 +1,7 @@
 ## Loading
 Load windtalk in both the windows/iframes
 ```html
-<script src="https://rawgit.com/pshihn/windtalk/master/dist/windtalk.min.js"></script>
+<script src="../dist/windtalk.min.js"></script>
 ```
 This will set up a **windtalk** object in your namespace. 
 
