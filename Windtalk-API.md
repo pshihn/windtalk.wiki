@@ -18,7 +18,7 @@ In the iframe/window call _expose_ to expose an object/function to the other win
 
 **target** is the object/function to expose
 
-**endPoint** (Optional) is the window that owns that object. Default value is 'self'. For most cases, you *do not need to* set this argument.
+**endPoint** (Optional) is the window that owns that object. Default value is 'self'. For most cases, you _**do not need to**_ set this argument.
 
 ```javascript
 const color = {
