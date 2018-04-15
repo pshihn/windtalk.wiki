@@ -1,11 +1,11 @@
 ## Loading
-Load windtalk in both the windows/iframes
+Load _windtalk_ in both the windows/iframes
 ```html
 <script src="../dist/windtalk.min.js"></script>
 ```
 This will set up a **windtalk** object in your namespace. 
 
-Or import UMD modules in your node project:
+Or import the UMD module in your node project:
 ```javascript
 const windtalk = require('windtalk');
 ```
@@ -14,11 +14,11 @@ const windtalk = require('windtalk');
 _windtalk_ supports the following methods:
 
 ### expose(target[, endPoint])
-In the iframes/window call _expose_ to expose that object/function to the other window. 
+In the iframe/window call _expose_ to expose an object/function to the other window. 
 
 **target** is the object/function to expose
 
-**endPoint** (Optional) is the window that owns that object. Default value is 'self'. For most cases you need to set this argument.
+**endPoint** (Optional) is the window that owns that object. Default value is 'self'. For most cases, you *do not need to* set this argument.
 
 ```javascript
 const color = {
