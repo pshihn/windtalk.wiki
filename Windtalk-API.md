@@ -64,4 +64,4 @@ Check out the [examples page](https://github.com/pshihn/windtalk/wiki/Examples).
 ## Contact
 If you have any questions/comments, add them to [issues](https://github.com/pshihn/windtalk/issues).
 
-Or [Tweet me](https://twitter.com/preetster)
+Or [tweet me](https://twitter.com/preetster).
