@@ -10,4 +10,58 @@ Or import UMD modules in your node project:
 const windtalk = require('windtalk');
 ```
 
+## Methods
+_windtalk_ supports the following methods:
 
+### expose(target[, endPoint])
+In the iframes/window call _expose_ to expose that object/function to the other window. 
+
+**target** is the object/function to expose
+
+**endPoint** (Optional) is the window that owns that object. Default value is 'self'. For most cases you need to set this argument.
+
+```javascript
+const color = {
+  red: 0,
+  green: 0,
+  blue: 0,
+  update: function () {
+    // update the ui
+  }
+};
+windtalk.expose(color);
+```
+
+```javascript
+function doAdd(a, b) {
+  retudn a + b;
+}
+windtalk.expose(doAdd);
+```
+
+### link(endPoint)
+Creates a proxy reference to the object/function exposed by the window (endPoint).
+
+**endPoint** is the window that exposes an object/function.
+
+```javascript
+const color = windtalk.link(iframe.contentWindow);
+color.red = 200;
+color.green = 150;
+color.blue = 10;
+color.update();
+```
+
+```javascript
+const doAdd = windtalk.link(win1);
+let result = await doAdd(2, 3);
+console.log(result); // 5
+```
+
+## Examples
+Check out the [examples page](https://github.com/pshihn/windtalk/wiki/Examples).
+
+## Contact
+If you have any questions/comments file it under [issues](https://github.com/pshihn/windtalk/issues).
+
+Or [Tweet me](https://twitter.com/preetster)
