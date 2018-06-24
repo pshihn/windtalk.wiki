@@ -14,11 +14,11 @@ To see how most people solve this problem, let's look at an example: A parent wi
 * Parent window parses the message
 * Parent window processes the `userInfo`
 
-*** Helper functions
+### Helper functions
 
 Developers will usually write some helper functions to deal with the boiler plate code. But, let's say you want to change the interface, or add new methods that you want to execute in the other window; you have to keep updating the code. 
 
-** Proxies
+## Proxies
 
 What you really want, is to access the object in the other window as if it was in your own scope. 
 For example, consider this object that is defined in the iframe:
